@@ -8,7 +8,7 @@
 
 ### Features
 * User authorization/login/signup (does not count towards the total)
-* Users can add/remove movies from their shelf
+* Users can add/remove movies from their shelf (watchlist)
 * Users can add/remove reviews for a particular movie
 * Users can upvote/downvote movies
 * Users can search for movies based on multiple criteria (name, release date, rating)
