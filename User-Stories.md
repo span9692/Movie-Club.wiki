@@ -3,7 +3,7 @@
 ## Users
 
 > ### - Sign Up
-> - As an unregistered and unrestricted user, I want to be able to sign up for the website via a sign-up form.
+> - As an unregistered and restricted user, I want to be able to sign up for the website via a sign-up form.
 
 >> -- When I'm on the /signup page:
 >>> - I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -31,3 +31,8 @@
 >>> - I would like to be able to type my review into a text area and click a "Submit Review" button to add my review to the movie.
 >>> - I would NOT like for my review to be able to be removed from the movie.
 >>>>> -So that someone who disagrees cannot delete my review.
+
+> ### - Watch List
+> - As a registered and authorized user, I would like to access my watchlist
+>> --When I'm on the main page, after logging in:
+>>> - I would like a 'watchlist' button that navigates to my watchlist.
