@@ -15,7 +15,7 @@
 >>>>> -So that I can try again without needing to refill forms I entered valid data into.
 
 > ### - Log in
-> - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+> - As a registered and authorized user, I want to be able to log in to the website via a log-in form.
 >> --When I'm on the /login page:
 >>> - I would like to be able to enter my email and password on a clearly laid out form.
 >>> - I would like the website to log me in upon successful completion of the lob-up form.
@@ -26,4 +26,8 @@
 >>>>> -So that I can try again without needing to refill forms I entered valid data into.
 
 > ### - Reviews
-> - 
+> - As a registered and authorized user, I want to be able to add a review to a movie through a clear and simple form.
+>> --When I'm on the /reviews/add page:
+>>> - I would like to be able to type my review into a text area and click a "Submit Review" button to add my review to the movie.
+>>> - I would NOT like for my review to be able to be removed from the movie.
+>>>>> -So that someone who disagrees cannot delete my review.
