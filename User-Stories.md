@@ -36,3 +36,6 @@
 > - As a registered and authorized user, I would like to access my watchlist
 >> --When I'm on the main page, after logging in:
 >>> - I would like a 'watchlist' button that navigates to my watchlist.
+>> --When I am on my watchlist page:
+>>> - I want to be able to add movies to my watch list.
+>>> - I want to be able to delete movies from my watch list. 
