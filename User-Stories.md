@@ -32,12 +32,12 @@
 >>> - I would NOT like for my review to be able to be removed from the movie.
 >>>>> -So that someone who disagrees cannot delete my review.
 
-> ### - Watch List
-> - As a registered and authorized user, I would like to access my watchlist
+> ### - Movie Graveyard
+> - As a registered and authorized user, I would like to access my graveyard
 >> --When I'm on the `/` page, after logging in:
->>> - I would like a `Watchlist` button that navigates to my watchlist.
+>>> - I would like a `graveyard` button that navigates to my graveyard.
 
->> --When I am on my watchlist page:
->>> - I want to be able to add movies to my watch list.
->>> - I want to be able to delete movies from my watch list. 
->>> - I want to be able to upvote and downvote movies on my watch list
+>> --When I am on my graveyard page:
+>>> - I want to be able to add movies to my graveyard.
+>>> - I want to be able to delete movies from my graveyard. 
+>>> - I want to be able to upvote and downvote movies on my graveyard.
