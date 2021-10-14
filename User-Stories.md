@@ -40,3 +40,4 @@
 >> --When I am on my watchlist page:
 >>> - I want to be able to add movies to my watch list.
 >>> - I want to be able to delete movies from my watch list. 
+>>> - I want to be able to upvote and downvote movies on my watch list
