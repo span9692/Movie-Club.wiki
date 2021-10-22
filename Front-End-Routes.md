@@ -1,11 +1,13 @@
 `/` => home page
 
-`/user/login` => Page for logging in
+`/user/login` => page for logging in
 
-`/users/register` => page for signing up
+`/user/register` => page for signing up
 
-`/users/watchlist` => page for seeing your list of movies
+`/movies` => page listing the movies in the database
 
-`/search` => page that renders the search bars and criteria, along with a full list of all movies in the database
+`/user/watchlist` => page for seeing your list of movies
 
-`/search/:movieId` => page to list a specific movie along with its reviews
+`/search` => page that renders the search results from the searchbar
+
+`/movies/:movieId` => page to list a specific movie along with its reviews and details
