@@ -7,11 +7,9 @@
 
 
 ### Features
-* User authorization/login/signup (does not count towards the total)
-* Users can add/remove movies from their shelf (watchlist)
-* Users can add/remove reviews for a particular movie
-* Users can upvote/downvote movies
-* Users can search for movies based on multiple criteria (name, release date, rating)
-* User's watch status (after a movie is watched, remove the movie from the "Watch List" table and add it to a "Watch Again" table
-* Recommend movies to users based on their preferences
+* User authorization/signup/login (does not count towards the total)
+* Users can add/remove movies from their shelf (graveyard)
+* Users can add/remove/edit reviews for a particular movie
+* Users can like/unlike movies
+* Users can search for movies based on full or partial name
 * Search bar to list of movies 
